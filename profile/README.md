@@ -7,6 +7,7 @@ When a supplier runs out, your quantity goes to 0. When they restock, it comes b
 - **Shopify app:** [apps.shopify.com/suppliermirror](https://apps.shopify.com/suppliermirror)
 - **Guides:** [suppliermirror.com/guides](https://suppliermirror.com/guides/?utm_source=github&utm_medium=org_profile)
 - **2-minute demo:** [YouTube](https://www.youtube.com/watch?v=ctzqSLzjoFM)
+- **Free tool:** [shopify-oversell-check](https://github.com/suppliermirror/shopify-oversell-check) finds the products you still sell that your supplier's Shopify store has sold out. Open source, MIT.
 - **Support:** support@suppliermirror.com
 
 Free for 10 products. Made by DataCortex IQ Private Limited.
